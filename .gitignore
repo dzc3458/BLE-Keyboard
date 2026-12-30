@@ -1,0 +1,25 @@
+# Gradle, Android Studio and build outputs
+.gradle/
+.idea/
+build/
+*.iml
+local.properties
+/build
+/captures
+.externalNativeBuild/
+.cxx/
+*.hprof
+hs_err_pid*.log
+replay_pid*.log
+
+# Private signing material: never commit keys or their passwords.
+keystore.properties
+keystore/
+*.jks
+*.keystore
+
+# Local build/install archives and personal working records
+/dist/
+/release-backup/
+/docs/
+.DS_Store
