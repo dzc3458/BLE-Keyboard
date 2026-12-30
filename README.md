@@ -4,9 +4,21 @@
 
 > 本仓库开源的是 **Android 端软件**。硬件部分仅列出本次用到的模块，设计资料另行发布。
 
-| 深色模式 | 浅色模式 |
+## 界面
+
+以下为 Android 手机横屏实机截图。
+
+| 深色键盘 | 浅色键盘 |
 |:---:|:---:|
 | ![深色全屏 TKL 键盘](assets/screenshots/keyboard-dark.png) | ![浅色全屏 TKL 键盘](assets/screenshots/keyboard-light.png) |
+
+| 深色键盘 · 日志 | 深色触控板鼠标 |
+|:---:|:---:|
+| ![深色键盘与按键日志](assets/screenshots/keyboard-log-dark.png) | ![深色触控板鼠标](assets/screenshots/mouse-dark.png) |
+
+深色主题下点「连接蓝牙」进入设备选择页；左侧是已连接过并保存目标特征的设备，右侧是附近设备扫描列表。
+
+![深色蓝牙设备选择页](assets/screenshots/connect-bluetooth-dark.png)
 
 ## 功能
 
