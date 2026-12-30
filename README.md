@@ -42,6 +42,8 @@
 
 链路：`Android → BLE → JDY-29 → UART → CH9329 → USB → 目标主机`。App 不直接配置 JDY-29 或 CH9329 的寄存器。
 
+![BLE-Keyboard 硬件连接：手机经 BLE 连接 JDY-29，JDY-29 通过串口连接 CH9329，CH9329 经 USB HID 连接电脑](assets/hardware-connection.png)
+
 ## 构建
 
 需要 JDK 17 与 Android SDK Platform 35；Gradle Wrapper 会使用 8.10.2 和 Android Gradle Plugin 8.8.2。首次构建需能访问 Gradle 与 Maven 依赖仓库。
